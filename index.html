@@ -96,7 +96,7 @@
     ]
   }
   </script>
-  <script type="module" crossorigin src="/assets/index-CyDGTF9B.js"></script>
+  <script type="module" crossorigin src="/assets/index-CPM2-2hY.js"></script>
   <link rel="stylesheet" crossorigin href="/assets/index-_xIXSZw9.css">
 </head>
 <body id="top">
@@ -178,7 +178,7 @@
             <div class="tag micro"><i class="led"></i> Shipped · V1</div>
             <h3>Reading invoices at scale</h3>
             <p>The rollout targets roughly <strong>70,000 supplier invoices</strong> in 30,000 PDFs a month across 20+ European markets. The legacy ABBYY FlexiCapture system it’s replacing costs about 655,000 PLN a year.</p>
-            <p>PyMuPDF and OCR prepare the input. Async Python on Azure Durable Functions calls the OpenAI Responses API. Pydantic v2 validates the response. A failed check sends the error back for another pass.</p>
+            <p>pypdfium2 (permissive-licensed, wrapped with explicit thread locks) and OCR prepare the input. Async Python on Azure Durable Functions calls the OpenAI Responses API. Pydantic v2 validates the response. A failed check sends the error back for another pass.</p>
             <details><summary>What keeps it running?</summary>
               <p>Durable Entities track tokens per minute so parallel jobs share the model quota. Large inputs spill to disk to keep memory bounded. I trace runs with OpenTelemetry and Application Insights. The functions run on Flex Consumption.</p>
             </details>

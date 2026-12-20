@@ -96,7 +96,7 @@
     ]
   }
   </script>
-  <script type="module" crossorigin src="/assets/index-CyDGTF9B.js"></script>
+  <script type="module" crossorigin src="/assets/index-CPM2-2hY.js"></script>
   <link rel="stylesheet" crossorigin href="/assets/index-_xIXSZw9.css">
 </head>
 <body id="top">
@@ -136,7 +136,7 @@
   <main id="content">
     <section class="hero wrap" aria-labelledby="name" data-act="0">
       <div class="intro">
-        <div class="location micro"><i class="led"></i> Polska <span class="slash">/</span> <time id="clock" datetime="2026-12-20T14:38:42.663Z">15:38 CET</time></div>
+        <div class="location micro"><i class="led"></i> Polska <span class="slash">/</span> <time id="clock" datetime="2026-12-20T14:39:46.755Z">15:39 CET</time></div>
         <h1 id="name">Vladyslav<br>Buriachok<span>.</span></h1>
         <p class="role">Product &amp; Forward-Deployed AI Engineer</p>
         <p class="summary">Buduję systemy AI w Pythonie i Azure. W Inter Cars uczę oprogramowanie czytać faktury na 1 500 pozycji.</p>
@@ -178,7 +178,7 @@
             <div class="tag micro"><i class="led"></i> Na produkcji · V1</div>
             <h3>Czytanie faktur w skali</h3>
             <p>Wdrożenie obejmuje docelowo ok. <strong>70 000 faktur zakupowych</strong> w 30 000 plikach PDF miesięcznie na ponad 20 rynkach europejskich. Zastępowany system ABBYY FlexiCapture kosztuje ok. 655 000 PLN rocznie.</p>
-            <p>PyMuPDF i OCR przygotowują wejście. Asynchroniczny Python na Azure Durable Functions wywołuje OpenAI Responses API. Pydantic v2 waliduje wynik, a błędne sprawdzenie odsyła korektę do kolejnego przebiegu.</p>
+            <p>pypdfium2 (na otwartej licencji, owinięte jawnie lockami wątkowymi) i OCR przygotowują wejście. Asynchroniczny Python na Azure Durable Functions wywołuje OpenAI Responses API. Pydantic v2 waliduje wynik, a błędne sprawdzenie odsyła korektę do kolejnego przebiegu.</p>
             <details><summary>Co trzyma to w pionie?</summary>
               <p>Durable Entities pilnują limitów tokenów na minutę, żeby równoległe zadania dzieliły pulę modelu. Duże dokumenty buforują się na dysku, utrzymując pamięć w ryzach. Przebiegi śledzę przez OpenTelemetry i Application Insights na Flex Consumption.</p>
             </details>

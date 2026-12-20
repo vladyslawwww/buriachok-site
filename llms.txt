@@ -16,5 +16,6 @@
 
 - [Email](mailto:vladyslav@buriachok.com)
 - [GitHub](https://github.com/vladyslawwww)
+- [Hugging Face](https://huggingface.co/vladyslawww)
 - [LinkedIn](https://www.linkedin.com/in/vladyslavburiachok/)
 - [Engineering stack and preferences](https://github.com/vladyslawwww/vladyslawwwstack)

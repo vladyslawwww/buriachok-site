@@ -1,10 +1,10 @@
-# Vladyslav Buriachok
+# Vladyslav Buriachok (`vladyslawwww`)
 
-> Product & Forward-Deployed AI Engineer based in Poland. EU citizen with full EU work authorization. Works in Python, Azure and applied AI.
+> Product & Forward-Deployed AI Engineer based in Poland. Works in Python, Azure and applied AI. Open to side projects, open-source collaborations, and selective non-competing AI/automation work.
 
 ## Portfolio
 
-- [Profile](https://buriachok.com/): Background, engineering work and contact details.
+- [Profile](https://buriachok.com/): Background, engineering work and contact details (English & Polish).
 - [Undocs](https://buriachok.com/#work): Production document extraction at Inter Cars S.A. using Python and Azure Durable Functions. Handles automotive invoices up to 1,500 line items at about $0.016 per document. The rollout targets roughly 70,000 invoices in 30,000 PDFs per month across 20+ European markets.
 - [Architecture in development](https://buriachok.com/#architecture): The next version is designed to run vendor-specific code in isolated microVMs first. A separate asynchronous agent will write and test extractors for unfamiliar formats.
 - [Engineering approach](https://buriachok.com/#approach): AI-assisted development with static checks and evaluations against booked accounting records.

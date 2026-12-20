@@ -1,0 +1,20 @@
+# Vladyslav Buriachok
+
+> Product & Forward-Deployed AI Engineer based in Poland. EU citizen with full EU work authorization. Works in Python, Azure and applied AI.
+
+## Portfolio
+
+- [Profile](https://buriachok.com/): Background, engineering work and contact details.
+- [Undocs](https://buriachok.com/#work): Production document extraction at Inter Cars S.A. using Python and Azure Durable Functions. Handles automotive invoices up to 1,500 line items at about $0.016 per document. The rollout targets roughly 70,000 invoices in 30,000 PDFs per month across 20+ European markets.
+- [Architecture in development](https://buriachok.com/#architecture): The next version is designed to run vendor-specific code in isolated microVMs first. A separate asynchronous agent will write and test extractors for unfamiliar formats.
+- [Engineering approach](https://buriachok.com/#approach): AI-assisted development with static checks and evaluations against booked accounting records.
+- [Bio-Coach](https://github.com/vladyslawwww/bio-coach): Open-source Swift 6 project for iOS, watchOS and macOS with local-first analytics and HealthKit sync.
+- [Background](https://buriachok.com/#about): Born in Odesa. Moved to Poland independently at 14. Software Engineer at Inter Cars S.A. since April 2026. Studies part-time at Akademia WIT in Warsaw.
+- [Recognition](https://buriachok.com/#recognition): Co-founded Lokaltu, which placed third out of 413 teams in Samsung Solve for Tomorrow in Poland. Led Incloosy, an accessibility project that received the Positive Impact Award.
+
+## Contact
+
+- [Email](mailto:vladyslav@buriachok.com)
+- [GitHub](https://github.com/vladyslawwww)
+- [LinkedIn](https://www.linkedin.com/in/vladyslavburiachok/)
+- [Engineering stack and preferences](https://github.com/vladyslawwww/vladyslawwwstack)

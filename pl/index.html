@@ -96,8 +96,8 @@
     ]
   }
   </script>
-  <script type="module" crossorigin src="/assets/index-CPM2-2hY.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-_xIXSZw9.css">
+  <script type="module" crossorigin src="/assets/index-Bq1TzSd1.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-atCDeDta.css">
 </head>
 <body id="top">
   <noscript><style>#about:not([open]){display:block;position:relative}.story-bar button,.story-controls,.menu,.path-select,.tool-steps,.viewport:not(#prism){display:none!important}.archive,.story-main,.chapter,.pages article{height:auto!important;display:block!important}.pages article{margin-block:60px}.story-main{overflow:visible}.steps,.tag i{display:none}#navigation{display:flex}@media (width<=800px){#navigation{display:none}}</style></noscript>
@@ -136,7 +136,7 @@
   <main id="content">
     <section class="hero wrap" aria-labelledby="name" data-act="0">
       <div class="intro">
-        <div class="location micro"><i class="led"></i> Polska <span class="slash">/</span> <time id="clock" datetime="2026-12-20T14:39:46.755Z">15:39 CET</time></div>
+        <div class="location micro"><i class="led"></i> Polska <span class="slash">/</span> <time id="clock" datetime="2026-12-20T14:43:07.024Z">15:43 CET</time></div>
         <h1 id="name">Vladyslav<br>Buriachok<span>.</span></h1>
         <p class="role">Product &amp; Forward-Deployed AI Engineer</p>
         <p class="summary">Buduję systemy AI w Pythonie i Azure. W Inter Cars uczę oprogramowanie czytać faktury na 1 500 pozycji.</p>
@@ -267,9 +267,24 @@
         <div class="tools">
           <div class="micro">Jak ewoluował mój workflow</div>
           <div class="tool-steps" role="group" aria-label="Coding workflow over time">
-            <button aria-pressed="false">Fragmenty z czatu</button><button aria-pressed="false">Cursor</button><button aria-pressed="false">Aider</button><button aria-pressed="false">Codex</button><button aria-pressed="false">OpenCode</button><button aria-pressed="false">Claude Code</button><button aria-pressed="true">Wiele agentów</button>
+            <button aria-pressed="false">Fragmenty z czatu</button><button aria-pressed="false">Cursor</button><button aria-pressed="false">Aider</button><button aria-pressed="false">Codex</button><button aria-pressed="false">OpenCode</button><button aria-pressed="false">Claude Code</button><button aria-pressed="true">T3 Code i multi-agent</button>
           </div>
-          <p aria-live="polite">Dziś orkiestruję wielu agentów w różnych środowiskach i automatyzuję powtarzalne zadania AI. Osobiście odpowiadam za to, co trafia na produkcję.</p>
+          <p aria-live="polite">Dziś pracuję głównie w T3 Code (bardzo lubię to narzędzie), orkiestrując wielu agentów w różnych środowiskach i automatyzując powtarzalne zadania AI. Osobiście odpowiadam za to, co trafia na produkcję.</p>
+        </div>
+        <div class="pyramid" aria-label="Verification trust pyramid">
+          <div class="micro">Piramida zaufania i weryfikacji</div>
+          <div class="pyramid-tier tier-3">
+            <span class="micro">Warstwa 3 · Proza i osąd · Ostateczność</span>
+            <strong>AGENTS.md, ADR-y, przenośne skille, review w świeżym kontekście</strong>
+          </div>
+          <div class="pyramid-tier tier-2">
+            <span class="micro">Warstwa 2 · Dowód behawioralny i formalny</span>
+            <strong>pytest, property tests, ≥80% mutation kill, ewaluacje na zaksięgowanych fakturach</strong>
+          </div>
+          <div class="pyramid-tier tier-1">
+            <span class="micro">Warstwa 1 · Bramki mechaniczne · 100% determinizmu</span>
+            <strong>Pyright / Swift 6 strict, Ruff, import-linter, Trivy SBOM, SPDX, unslop, hooki CI</strong>
+          </div>
         </div>
         <p>Monorepo w Pythonie 3.14 działa na uv. Pyright, Ruff i import-linter sprawdzają kod zanim w ogóle ruszy pytest. Merge trainy w CI pilnują też skanu Trivy SBOM oraz zgodności licencji SPDX (tylko MIT, Apache i BSD).</p>
         <p>Wdrażam praktykantów i mentoruję osoby z zespołu z Gita oraz pracy z agentami kodującymi. Przejrzałem też ok. 27 CV i brałem udział w rozmowach na naszego AI Tech Leada.</p>
@@ -285,10 +300,10 @@
     </section>
     <section id="projects" class="chapter wrap" data-act="5">
       <div class="narrative personal">
-        <div class="eyebrow micro">03 <b></b> Projekt osobisty · 2026</div>
+        <div class="eyebrow micro">03 <b></b> Eksperyment „software factory” · 2026</div>
         <h2><a href="https://github.com/vladyslawwww/bio-coach">Bio-Coach <svg class="ne"><use href="#arrow"></use></svg></a></h2>
-        <p>Buduję z agentami open-source’ową aplikację local-first na iOS, watchOS i macOS. HealthKit synchronizuje dane, pięć filarów deterministycznej analityki działa lokalnie, a modele podpina się własnym kluczem lub przez lokalny mostek CLI.</p>
-        <p>Kod w Swift 6 podzieliłem na modułowe pakiety SwiftPM, a analitykę sprawdzam deterministycznymi testami właściwości (property tests) i mutation testingiem.</p>
+        <p>Open-source’owa aplikacja local-first na iOS, watchOS i macOS z synchronizacją HealthKit, pięcioma filarami deterministycznej analityki i AI coachingiem (BYOK / lokalny mostek CLI) — prowadzona jako skrajny <strong>eksperyment autonomicznej fabryki oprogramowania bez czytania kodu</strong>.</p>
+        <p>Całość buduję z telefonu, nie przeglądając ręcznie kodu. Właśnie dlatego projekt jest celowo przeładowany mechanicznymi bezpiecznikami: modułowe pakiety Swift 6 SwiftPM, cross-modelowe review PR-ów, property tests, mutation testing, budżety kontekstu i automatyczny linter unslop.</p>
         <a href="https://github.com/vladyslawwww/bio-coach" class="inline">Zobacz kod <svg class="ne"><use href="#arrow"></use></svg></a>
       </div>
       <div class="viewport device" aria-hidden="true">

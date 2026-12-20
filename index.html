@@ -96,8 +96,8 @@
     ]
   }
   </script>
-  <script type="module" crossorigin src="/assets/index-CPM2-2hY.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-_xIXSZw9.css">
+  <script type="module" crossorigin src="/assets/index-Bq1TzSd1.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-atCDeDta.css">
 </head>
 <body id="top">
   <noscript><style>#about:not([open]){display:block;position:relative}.story-bar button,.story-controls,.menu,.path-select,.tool-steps,.viewport:not(#prism){display:none!important}.archive,.story-main,.chapter,.pages article{height:auto!important;display:block!important}.pages article{margin-block:60px}.story-main{overflow:visible}.steps,.tag i{display:none}#navigation{display:flex}@media (width<=800px){#navigation{display:none}}</style></noscript>
@@ -267,9 +267,24 @@
         <div class="tools">
           <div class="micro">How my workflow evolved</div>
           <div class="tool-steps" role="group" aria-label="Coding workflow over time">
-            <button>Chat snippets</button><button>Cursor</button><button>Aider</button><button>Codex</button><button>OpenCode</button><button>Claude Code</button><button aria-pressed="true">Multiple agents</button>
+            <button>Chat snippets</button><button>Cursor</button><button>Aider</button><button>Codex</button><button>OpenCode</button><button>Claude Code</button><button aria-pressed="true">T3 Code &amp; multi-agent</button>
           </div>
-          <p aria-live="polite">Today I coordinate agents across multiple harnesses and automate recurring AI jobs. I review what goes into production.</p>
+          <p aria-live="polite">Today I run my workflow in T3 Code (really love it), coordinating agents across multiple harnesses and automating recurring AI jobs. I review what goes into production.</p>
+        </div>
+        <div class="pyramid" aria-label="Verification trust pyramid">
+          <div class="micro">The verification trust pyramid</div>
+          <div class="pyramid-tier tier-3">
+            <span class="micro">Layer 3 · Prose &amp; judgment · Last resort</span>
+            <strong>AGENTS.md, ADRs, portable skills, fresh-context reviews</strong>
+          </div>
+          <div class="pyramid-tier tier-2">
+            <span class="micro">Layer 2 · Behavioral &amp; formal proof</span>
+            <strong>pytest, seeded property tests, ≥80% mutation kill, booked-invoice evals</strong>
+          </div>
+          <div class="pyramid-tier tier-1">
+            <span class="micro">Layer 1 · Mechanical gates · 100% deterministic</span>
+            <strong>Pyright / Swift 6 strict, Ruff, import-linter, Trivy SBOM, SPDX, unslop, CI hooks</strong>
+          </div>
         </div>
         <p>The Python 3.14 monorepo uses uv. Pyright, Ruff and import-linter check the code before pytest runs. CI merge trains also gate changes on a Trivy software bill of materials and an SPDX license check for MIT, Apache and BSD.</p>
         <p>I’ve onboarded trainees and mentored a peer on Git and coding agents. I also screened about 27 CVs and interviewed candidates for our AI Tech Lead role.</p>
@@ -285,10 +300,10 @@
     </section>
     <section id="projects" class="chapter wrap" data-act="5">
       <div class="narrative personal">
-        <div class="eyebrow micro">03 <b></b> Personal project · 2026</div>
+        <div class="eyebrow micro">03 <b></b> Software factory experiment · 2026</div>
         <h2><a href="https://github.com/vladyslawwww/bio-coach">Bio-Coach <svg class="ne"><use href="#arrow"/></svg></a></h2>
-        <p>I’m building an open-source, local-first app for iOS, watchOS and macOS with coding agents. HealthKit syncs the data. Five pillars of deterministic analytics run locally. For model access, bring your own key or use the local CLI bridge.</p>
-        <p>I split the Swift 6 code into SwiftPM packages and use seeded property tests and mutation testing to check the analytics.</p>
+        <p>An open-source, local-first Apple ecosystem app (iOS, watchOS, macOS) with HealthKit sync, five pillars of deterministic analytics, and BYOK / local CLI AI coaching—built as an extreme <strong>zero-human-code-review software factory experiment</strong>.</p>
+        <p>I build the entire thing from my phone without manually reading the code. Because of that, it is intentionally over-engineered with mechanical guardrails: modular Swift 6 SwiftPM packages, cross-model adversarial PR reviews, seeded property tests, mutation testing, context-budget checks, and automated unslop gates.</p>
         <a href="https://github.com/vladyslawwww/bio-coach" class="inline">View source <svg class="ne"><use href="#arrow"/></svg></a>
       </div>
       <div class="viewport device" aria-hidden="true">
